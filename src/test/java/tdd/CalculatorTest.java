@@ -32,4 +32,9 @@ public class CalculatorTest {
     void newLineInString(){
         assertEquals(6, calculator.add("1\n2,3"));
     }
+
+    @Test
+    void differentDelimiter(){
+        assertEquals(3,calculator.add("//;\n1;2"));
+    }
 }
