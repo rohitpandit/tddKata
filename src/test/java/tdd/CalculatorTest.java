@@ -22,4 +22,9 @@ public class CalculatorTest {
     void twoNumbersAdd(){
         assertEquals(3, calculator.add("1,2"));
     }
+
+    @Test
+    void addAnyAmountOfNumbers(){
+        assertEquals(10, calculator.add("1,2,3,4"));
+    }
 }
