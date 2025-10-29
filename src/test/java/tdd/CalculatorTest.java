@@ -1,4 +1,15 @@
 package tdd;
 
+import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 public class CalculatorTest {
+
+    private final Calculator calculator = new Calculator();
+
+    @Test
+    void emptyStringAdd(){
+        assertEquals(0, calculator.add(""));
+    }
 }
