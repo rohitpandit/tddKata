@@ -5,6 +5,12 @@ public class Calculator {
         if(numbers.length()==1){
             return Integer.parseInt(numbers);
         }
-        return 0;
+        String[] nums = numbers.split(",");
+        int res = 0;
+        if(nums.length == 2){
+            res = Integer.parseInt(nums[0]) + Integer.parseInt(nums[1]);
+        }
+
+        return res;
     }
 }
