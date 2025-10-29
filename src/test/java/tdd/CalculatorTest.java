@@ -12,4 +12,9 @@ public class CalculatorTest {
     void emptyStringAdd(){
         assertEquals(0, calculator.add(""));
     }
+
+    @Test
+    void singleNumberAdd(){
+        assertEquals(1, calculator.add("1"));
+    }
 }
