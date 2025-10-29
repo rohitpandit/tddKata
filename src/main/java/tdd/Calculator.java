@@ -6,7 +6,7 @@ public class Calculator {
         if(numbers.isEmpty()){
             return res;
         }
-        String[] nums = numbers.split(",");
+        String[] nums = numbers.split("[,\n]+");
         for(String num: nums){
             res += Integer.parseInt(num);
         }
