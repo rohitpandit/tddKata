@@ -17,4 +17,9 @@ public class CalculatorTest {
     void singleNumberAdd(){
         assertEquals(1, calculator.add("1"));
     }
+
+    @Test
+    void twoNumbersAdd(){
+        assertEquals(3, calculator.add("1,2"));
+    }
 }
